@@ -175,3 +175,14 @@ $RECYCLE.BIN/
 # the project root. Anchored so a reports/ folder elsewhere stays tracked.
 /reports/
 /test-results/
+
+**/chat-exports/
+**/chat_exports/
+**/chat-transcripts/
+**/conversation-exports/
+**/conversation-logs/
+**/.claude/projects/
+**/.claude/debug/
+**/.claude/session-env/
+**/.claude/history.jsonl
+**/.claude/settings.local.json
